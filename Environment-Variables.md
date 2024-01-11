@@ -1,4 +1,4 @@
-Everything is disabled on the bot by default with the exception of RCON, Help, and Monitor cog. Below is a list of optional environment variables that enable optional cogs with their configuration.
+Everything is disabled on the bot by default with the exception of RCON, Help, and Monitor cogs. Below is a list of optional environment variables that enable certain cogs with their configuration.
 
 ## Optional Environment Variables
 Variable | Description
