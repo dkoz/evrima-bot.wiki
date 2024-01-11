@@ -1,4 +1,4 @@
-## Optional Environmental Variables
+## Optional Environment Variables
 Variable | Description
 --- | ---
 CHATLOG_CHANNEL | Channel where you want chat logs to be posted.
