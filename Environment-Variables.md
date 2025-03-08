@@ -1,11 +1,18 @@
 Everything is disabled on the bot by default with the exception of RCON, Help, and Monitor cogs. Below is a list of optional environment variables that enable certain cogs with their configuration.
 
+## Required Variables
+Variable | Description
+--- | ---
+BOT_TOKEN | Token for running the bot.
+BOT_PREFIX | Prefix used for regular chat commands.
+RCON_HOST | Host IP address.
+RCON_PORT | Port used for RCON on your server.
+RCON_PASS | The password you set for RCON.
+
 ## Optional Environment Variables
 Variable | Description
 --- | ---
 SERVERNAME | The name of the server.
-MAXPLAYERS | Maximum number of players allowed on the server.
-CURRENTMAP | The current map for your server
 ENABLE_LOGGING | Enables the logging on your server. (You must configure FTP Information when enabling this feature!)
 CHATLOG_CHANNEL | Channel where you want chat logs to be posted.
 KILLFEED_CHANNEL | Channel where you want kill feed to be posted.
@@ -14,6 +21,8 @@ FTP_HOST | Host information for the FTP connection.
 FTP_PORT | Port number for the FTP connection.
 FTP_USER | Username for FTP access.
 FTP_PASS | Password for your FTP account.
+FILE_PATH | Example `/TheIsle/Saved/Logs/TheIsle-Shipping.log`
+ADMIN_FILE_PATH | Example `/TheIsle/Saved/Config/LinuxServer/Game.ini`
 ENABLE_INJECTIONS | Enable admin injections for your bot.
 PTERO_ENABLE | Enable Pterodactyl Panel support
 PTERO_URL | Url to your pterodactyl panel.
