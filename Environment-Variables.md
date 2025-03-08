@@ -12,7 +12,6 @@ RCON_PASS | The password you set for RCON.
 ## Optional Environment Variables
 Variable | Description
 --- | ---
-SERVERNAME | The name of the server.
 ENABLE_LOGGING | Enables the logging on your server. (You must configure FTP Information when enabling this feature!)
 CHATLOG_CHANNEL | Channel where you want chat logs to be posted.
 KILLFEED_CHANNEL | Channel where you want kill feed to be posted.
