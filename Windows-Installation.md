@@ -23,5 +23,5 @@ notepad .env
 ```
 4. Start the bot
 ```
-py main.py
+python main.py
 ```
