@@ -8,6 +8,7 @@ BOT_PREFIX | Prefix used for regular chat commands.
 RCON_HOST | Host IP address.
 RCON_PORT | Port used for RCON on your server.
 RCON_PASS | The password you set for RCON.
+DEFAULT_GUILDS | The Guild ID where slash commands will appear.
 
 ## Optional Environment Variables
 Variable | Description
