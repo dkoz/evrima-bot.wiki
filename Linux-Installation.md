@@ -1,3 +1,6 @@
+## Requirements
+- Python 3.12
+
 ## Linux Setup
 1. Create a new user and switch to it.
 ```
